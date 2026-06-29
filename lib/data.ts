@@ -126,3 +126,4 @@ export const getColorForScore = (score: number): string => {
   if (score >= 60) return '#f97316';
   return '#ef4444';
 };
+// fix later
